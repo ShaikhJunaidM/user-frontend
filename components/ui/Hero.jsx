@@ -8,7 +8,7 @@ const Hero = () => {
       <div className="image-container relative w-full h-52 sm:h-64 md:h-80 overflow-hidden">
         <Image
           alt="Hanger_Img"
-          src="/images/hero-img.png"
+          src="/images/hero-img/hero-img.png"
           sizes="100vw"
           fill
           className="hero-img object-cover"
