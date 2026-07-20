@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+/* copying/selection of text or anything from website is disabled */
+.no-copy {
+  -webkit-user-select: none; /* Safari */
+  -ms-user-select: none; /* IE 10 and Edge */
+  user-select: none; /* Standard syntax for Chrome, Firefox, and Opera */
+}
+
+/* fonts and color-pallete of website */
+
+@theme {
+  --font-gazpacho: var(--custom-font), serif;
+  --font-satoshi: var(--custom-font), serif;
+  --color-base: #fffdf7;
+  --color-base2: #1a1a1a;
+  --color-primary: #e8ddd5;
+  --color-secondary: #d4cbbe;
+  --color-accent: #2f5f48;
+  --color-highlights: #eedd82;
+}
+
+/* specific styling for links */
+ul > li > a {
+  color: var(--color-accent);
+}
+
+/* specific style for hero image  */
+.hero-container > .hero-img {
+  object-fit: cover;
+  object-position: top center;
+}
+
+/* form inputs styling */
+form > input:not(.prefix-input):not(.main-phone-input),
+textarea,
+.phone-box {
+  padding: 10px 4px;
+  outline: none;
+  border-bottom: 2px solid var(--color-accent);
+  width: 80%;
+  max-width: 600px;
+  box-sizing: border-box;
+  resize: none;
+}
+
+/* Flex layout keeps 91 on the left and the number on the right inside the line */
+.phone-box {
+  display: flex;
+  align-items: center;
+}
+
+/* Reset default styles for the inputs inside the phone container */
+.prefix-input,
+.main-phone-input {
+  border: none !important;
+  outline: none !important;
+  background: transparent;
+  padding: 0 !important;
+  margin: 0;
+  height: 100%;
+}
+
+/* Setting a tight, explicit width for the +91 prefix */
+.prefix-input {
+  width: 35px;
+  color: #888;
+  font-weight: 500;
+}
+
+/* Force the actual text box to fill up the remaining space right next to +91 */
+.main-phone-input {
+  flex: 1;
+}
+
+input:focus {
+  outline: none;
+}
