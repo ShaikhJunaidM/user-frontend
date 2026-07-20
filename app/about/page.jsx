@@ -26,7 +26,7 @@ const AboutUs = () => {
           {/* Left Column: Image Wrapper */}
           <div className="relative w-full lg:w-1/2 h-64 sm:h-80 md:h-100 overflow-hidden rounded-sm shadow-sm">
             <Image
-              src="/images/cards-img/image2.jpg"
+              src="/images/cards-img/image9.jpg"
               alt="Artisan wood crafting process"
               fill
               className="object-cover"
